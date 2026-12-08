@@ -3,7 +3,10 @@
 Custom `controls.sii` configurations for using the MOZA Multifunction Stalks in **Euro Truck Simulator 2** and **American Truck Simulator**.
 
 The configurations allow the stalks to control vehicle functions such as indicators, lighting and the retarder, with different software handling depending on the operating system.
+## Layout
+![OPTIONS](images/MOZA-TSW-Annotated.png)
 
+![OPTIONS](images/MOZA-Stalks-Annotated.png)
 ## Configuration variants
 
 | File / Setup | Indicator handling | Other stalk functions |
